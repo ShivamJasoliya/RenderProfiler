@@ -1,3 +1,35 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# React Native
+android/app/build/
+android/.gradle/
+android/build/
+ios/Pods/
+ios/build/
+*.lock
+
+# Xcode
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+
+# JetBrains
+.idea/
+
+# Misc
+.vscode/
+*.swp
+*.swo
+coverage/
+dist/
 # OSX
 #
 .DS_Store

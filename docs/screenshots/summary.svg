@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#101529" rx="24" />
+  <rect x="72" y="72" width="1056" height="84" fill="#1d2a4d" rx="16" />
+  <text x="100" y="130" fill="#f3f7ff" font-size="36" font-family="Arial, Helvetica, sans-serif">RenderProfiler Summary Panel</text>
+  <rect x="72" y="180" width="1056" height="380" fill="#172040" rx="24" />
+  <text x="98" y="240" fill="#8bd9ff" font-size="28" font-family="Arial, Helvetica, sans-serif">Renders/sec</text>
+  <text x="98" y="290" fill="#ff5e64" font-size="28" font-family="Arial, Helvetica, sans-serif">Wasted renders</text>
+  <text x="98" y="340" fill="#91ff8a" font-size="28" font-family="Arial, Helvetica, sans-serif">Top by render count</text>
+  <text x="98" y="390" fill="#ffd95d" font-size="28" font-family="Arial, Helvetica, sans-serif">Top by duration</text>
+</svg>

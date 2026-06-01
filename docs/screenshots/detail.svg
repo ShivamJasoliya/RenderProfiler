@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#0f172a" rx="24" />
+  <rect x="72" y="72" width="1056" height="84" fill="#1a2540" rx="16" />
+  <text x="100" y="130" fill="#f9fbff" font-size="36" font-family="Arial, Helvetica, sans-serif">Component Detail View</text>
+  <rect x="72" y="180" width="1056" height="380" fill="#1d263c" rx="24" />
+  <text x="98" y="240" fill="#ff8b72" font-size="28" font-family="Arial, Helvetica, sans-serif">BadChild</text>
+  <text x="98" y="290" fill="#fdfdfd" font-size="24" font-family="Arial, Helvetica, sans-serif">No props, state, or context changed — wasted render detected.</text>
+  <text x="98" y="345" fill="#87d28f" font-size="24" font-family="Arial, Helvetica, sans-serif">Timeline of last renders with wasted markers.</text>
+</svg>

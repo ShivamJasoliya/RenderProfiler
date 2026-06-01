@@ -83,6 +83,27 @@ The included demo (`example/`) contains:
 - A deliberately bad component (`BadChild`) that receives a new `style` object on every parent render, causing wasted re-renders
 - A `GoodChild` wrapped in `React.memo` for comparison
 
+## Demo Screenshots
+Below are demo screenshots showing the RenderProfiler overlay and how it surfaces re-render data in the app.
+
+### Overlay and live render stats
+![RenderProfiler overlay summary](docs/screenshots/overview.svg)
+
+### Summary panel with render counts
+![Summary panel with render counts](docs/screenshots/summary.svg)
+
+### Component detail view for wasted renders
+![Component detail view](docs/screenshots/detail.svg)
+
+### Highlighted wasted render badge
+![Wasted render highlight](docs/screenshots/highlight.svg)
+
+These screenshots help explain how RenderProfiler:
+- shows component names and render counts
+- highlights wasted renders with red badges
+- displays a drill-down view explaining why a component re-rendered
+- keeps the overlay small and draggable inside the app
+
 ## Running Tests
 
 ```bash

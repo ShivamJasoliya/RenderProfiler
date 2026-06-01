@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#131a35" rx="24" />
+  <rect x="72" y="72" width="1056" height="84" fill="#1f2c4f" rx="16" />
+  <text x="100" y="130" fill="#f7fbff" font-size="36" font-family="Arial, Helvetica, sans-serif">Wasted Render Highlight</text>
+  <rect x="72" y="180" width="1056" height="380" fill="#18214a" rx="24" />
+  <rect x="102" y="240" width="292" height="86" fill="#601f2c" rx="18" />
+  <text x="118" y="295" fill="#ffb7b7" font-size="28" font-family="Arial, Helvetica, sans-serif">BadChild ×4</text>
+  <text x="428" y="295" fill="#ffd86b" font-size="24" font-family="Arial, Helvetica, sans-serif">wasted — no changes</text>
+</svg>

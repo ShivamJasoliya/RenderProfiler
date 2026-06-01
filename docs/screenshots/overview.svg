@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#11172b" rx="24" />
+  <rect x="72" y="72" width="1056" height="84" fill="#242c45" rx="16" />
+  <text x="100" y="130" fill="#f5f7ff" font-size="36" font-family="Arial, Helvetica, sans-serif">RenderProfiler Demo Overlay</text>
+  <rect x="72" y="180" width="1056" height="380" fill="#1a2034" rx="24" />
+  <text x="98" y="240" fill="#55b1ff" font-size="28" font-family="Arial, Helvetica, sans-serif">• Live render stats</text>
+  <text x="98" y="290" fill="#ffe066" font-size="28" font-family="Arial, Helvetica, sans-serif">• Wasted render detection</text>
+  <text x="98" y="340" fill="#7efc99" font-size="28" font-family="Arial, Helvetica, sans-serif">• Drill-down detail view</text>
+  <text x="98" y="390" fill="#f5f7ff" font-size="24" font-family="Arial, Helvetica, sans-serif">The overlay appears on top of the app and updates in real time.</text>
+</svg>
